@@ -1,0 +1,26 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Reglas para usuarios
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+      allow read: if request.auth != null; // Los usuarios pueden leer otros usuarios
+    }
+    
+    // Reglas para clientes
+    match /clientes/{clienteId} {
+      allow read, write: if request.auth != null;
+    }
+    
+    // Reglas para trabajos
+    match /trabajos/{trabajoId} {
+      allow read, write: if request.auth != null;
+    }
+    
+    // Reglas para invitaciones
+    match /invitations/{invitationId} {
+      allow read, write: if request.auth != null;
+    }
+  }
+}
+

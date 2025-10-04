@@ -1,0 +1,36 @@
+{
+  "name": "pwa-dashboard-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PWA Dashboard con React + MUI, Node.js + Express, MongoDB y Google Drive",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/kill-ports-cross-platform.js && turbo run dev",
+    "dev:clean": "node scripts/kill-ports-cross-platform.js && turbo run dev",
+    "kill-ports": "node scripts/kill-ports-cross-platform.js",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "clean": "turbo run clean",
+    "type-check": "turbo run type-check"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.12",
+    "@types/node": "^20.8.0",
+    "typescript": "^5.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "packageManager": "npm@9.6.7"
+  ,
+  "overrides": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
+

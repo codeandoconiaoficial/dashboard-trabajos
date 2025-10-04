@@ -1,0 +1,11 @@
+.invite-user-form__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 8px;
+}
+
+.invite-user-form__info {
+  margin-top: 8px;
+}
+

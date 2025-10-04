@@ -1,0 +1,19 @@
+.trabajo-form__content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 8px;
+}
+
+.trabajo-form__quick-create-btn {
+  border-style: dashed;
+  border-color: var(--primary-main, #1976d2);
+  color: var(--primary-main, #1976d2);
+}
+
+.trabajo-form__quick-create-btn:hover {
+  border-style: solid;
+  background-color: var(--primary-light, #42a5f5);
+  color: white;
+}
+

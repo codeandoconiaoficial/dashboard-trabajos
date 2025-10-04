@@ -1,0 +1,5 @@
+# Ignorar todas las fotos subidas
+*
+# Pero mantener el directorio
+!.gitignore
+

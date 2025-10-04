@@ -1,0 +1,9 @@
+# AGREGA ESTAS VARIABLES A: apps/backend/.env
+
+# Firebase Configuration
+FIREBASE_PROJECT_ID=caltermanmf
+FIREBASE_STORAGE_BUCKET=caltermanmf.appspot.com
+GOOGLE_APPLICATION_CREDENTIALS=./firebase-service-account.json
+
+# Cambiar la URL de la API para usar Firebase Functions
+API_URL=https://us-central1-caltermanmf.cloudfunctions.net/api

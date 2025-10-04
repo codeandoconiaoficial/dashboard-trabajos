@@ -1,0 +1,143 @@
+/* UsuariosPage.css */
+.usuarios-page {
+  padding: 24px;
+}
+
+.usuarios-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.usuarios-title-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.usuarios-title-icon {
+  font-size: 32px;
+  color: #1976d2;
+}
+
+.usuarios-search-section {
+  padding: 16px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.usuarios-table-container {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.usuarios-table {
+  width: 100%;
+}
+
+.usuarios-table-header {
+  background-color: #f5f5f5;
+}
+
+.usuarios-table-row:hover {
+  background-color: #f9f9f9;
+}
+
+.usuarios-actions-cell {
+  text-align: center;
+}
+
+.usuarios-action-button {
+  margin: 0 4px;
+}
+
+.usuarios-pagination {
+  display: flex;
+  justify-content: center;
+  padding: 16px;
+}
+
+.usuarios-empty-state {
+  text-align: center;
+  padding: 32px;
+  color: #666;
+}
+
+.usuarios-loading {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+}
+
+.usuarios-user-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.usuarios-user-name {
+  font-weight: 500;
+}
+
+.usuarios-rol-chip {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.usuarios-estado-chip {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.usuarios-context-menu {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.usuarios-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+}
+
+.usuarios-menu-icon {
+  font-size: 20px;
+}
+
+.usuarios-menu-text {
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .usuarios-page {
+    padding: 16px;
+  }
+  
+  .usuarios-header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  
+  .usuarios-title-section {
+    justify-content: center;
+  }
+  
+  .usuarios-table-container {
+    overflow-x: auto;
+  }
+  
+  .usuarios-user-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
